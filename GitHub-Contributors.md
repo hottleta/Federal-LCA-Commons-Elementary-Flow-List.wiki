@@ -6,6 +6,5 @@ This GitHub guide to [forking](https://guides.github.com/activities/forking/) pr
 
 We further recommend working within a text or code editor (not Excel) to make changes to the CSV files, because when Excel opens and saves the files it can result in changes to special characters due to encoding issues. Once you perform a pull request, please request that it be reviewed by a [maintainer](People#maintainers). 
   
-
 The two primary manners of contributing are by [adding to the flow list](Adding-to-Flow-List) and [creating of editing 
 flow mappings](Creating-or-Editing-FlowMappings) files.  Other forms of contribution are also welcome, such as improvements to the list building code, JSON-LD output writing, adding analysis functions or tests, etc.
