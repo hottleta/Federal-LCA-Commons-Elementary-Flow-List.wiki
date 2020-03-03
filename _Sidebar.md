@@ -1,9 +1,2 @@
-Home
-* info
-* stuff
-* blah
+[Getting Started](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Getting-Started-with-FEDEFL)
 
-Second thing
-* thing
-* other
-* this
