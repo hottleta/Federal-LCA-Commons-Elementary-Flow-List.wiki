@@ -1,5 +1,3 @@
-## Maintaining the List 
-
 Designated members of the Federal LCA Commons Technical Working Group and their contractors and associates 
 maintain the list.
 
