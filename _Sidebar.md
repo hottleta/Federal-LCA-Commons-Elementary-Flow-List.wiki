@@ -3,4 +3,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download for Use](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Download-for-Use)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping a Dataset](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Mapping-a-Dataset)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source Data](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Prep-Source-Data)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Resources](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Mapping_Resources)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Resources](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/wiki/Resources-for-Mapping)
