@@ -6,7 +6,7 @@
 1. Download the [FEDEFL and All_Mappings CSVs](Resources).
 2.  If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
 
-> =index(FEDEFLnames in resource files,match('SourceFlowName' entry in mapping template,'SourceFlowName'array in resource files,0))
+'=index(FEDEFLnames in resource files,match('SourceFlowName' entry in mapping template,'SourceFlowName'array in resource files,0))'
 
 [Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)
 3. 
