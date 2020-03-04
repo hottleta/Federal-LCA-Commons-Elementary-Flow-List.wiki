@@ -10,6 +10,7 @@
 
 Example formula in cell H2 for 'TargetFlowName' in the template:
 
+
 `=INDEX('All_Mappings.csv'!$H:$H,MATCH(B2,'All_Mappings.csv'!$B:$B,0))`
 This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process.  
 
