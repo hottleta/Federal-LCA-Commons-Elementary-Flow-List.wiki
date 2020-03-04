@@ -1,6 +1,7 @@
 # Pre-Formatting
 1. Download the [mapping template CSV](Resources).
 2. Paste in your 'source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). The list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
+3. Your flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
 
 # Flowable Mapping
 1. Download the [FEDEFL and All_Mappings CSVs](Resources).
@@ -24,4 +25,5 @@ This formula can be applied to the whole list to generate as many mappings as po
 *  [EPA - Chemistry Dashboard](https://comptox.epa.gov/dashboard)
 *  [NIH - PubChem](https://pubchem.ncbi.nlm.nih.gov/)
 
+If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'. 
 
