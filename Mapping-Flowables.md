@@ -15,6 +15,7 @@ Example formula in cell H2 for 'TargetFlowName' in the template:
 This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process.  
 
 [Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
-3. 
+
+3. fdaf
 
 
