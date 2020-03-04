@@ -23,7 +23,7 @@ To learn more about the Federal LCA Commons click here:
 
 # Mapping a Dataset
 
-info about mapping a dataset
+This section provides guidance to users interested in generating a mapping of their own dataset or existing openLCA projects to the FEDEFL. This will enable integration with the current repositories on the Federal LCA Commons that were generated using the FEDEFL.
 
 ## Resources for Mapping
 
