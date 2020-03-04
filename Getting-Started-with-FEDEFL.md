@@ -79,3 +79,13 @@ If you were able to identify a synonym or CAS you can check the FEDEFL CSV again
 ## Mapping Contexts
 
 info about mapping contexts
+
+
+## Generating a JSON-LD File
+
+
+
+Link to Jupyter binder folder
+
+Once your JSON-LD file is generated you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings  in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
+
