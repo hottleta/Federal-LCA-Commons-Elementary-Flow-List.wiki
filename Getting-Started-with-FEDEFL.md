@@ -89,3 +89,5 @@ Link to Jupyter binder folder
 
 Once your JSON-LD file is generated you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings  in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cablDS4Z04M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
