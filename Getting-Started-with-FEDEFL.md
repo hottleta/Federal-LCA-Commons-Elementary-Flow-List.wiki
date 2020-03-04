@@ -3,3 +3,19 @@ The FEDEFL is developed using a Python package. The code generates a standardize
 The version of the package (see Releases) corresponds to the version of the flow list that it provides. The complete or 'master' list contains all valid flows, where the 'preferred' flows are the recommended flows for use in LCA data. The FEDEFL script can export complete or subsets of the flow list and mapping files as a ZIP archive of JSON-LD files conforming to the openLCA software.
 
 The background and methodology behind creation of the flow list, as well as a summary of the flow list itself can be found in the USEPA Report 'The Federal LCA Commons Elementary Flow List: Background, Approach, Description and Recommendations for Use'
+
+# Download for Use
+
+The current FEDEFL release is available on the Federal LCA Commons here:
+[FEDEFL on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/Federal_LCA_Commons/elementary_flow_list/datasets)
+
+
+Simply click “Download” and select the format you prefer. JSON-LD is recommended for use with openLCA. Create a new database in openLCA, selecting ‘Units and flow properties’ under the ‘Database content’ category, then import your JSON_LD file to get started.
+
+
+The TRACI LCIA method is also available on the Commons mapped and ready to use with the FEDEFL. It can be found here:
+[TRACI on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/US_Environmental_Protection_Agency/TRACI/datasets)
+
+
+To learn more about the Federal LCA Commons click here:
+[About the Federal LCA Commons](https://www.lcacommons.gov/about-us-0)
