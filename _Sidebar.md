@@ -1,6 +1,6 @@
 [Wiki Home](Home)  
 [Getting Started](Getting-Started-with-FEDEFL)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download for Use](Download-for-Use)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download for Use](Getting-Started-with-FEDEFL#download-for-use)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping a Dataset](Mapping-a-Dataset)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source Data](Prep-Source-Data)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Resources](Resources)
