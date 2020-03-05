@@ -61,7 +61,7 @@ If using excel, we recommend using an Index/Match formula across the files to ge
 
 Example formula in cell H2 for 'TargetFlowName' in the template:
 
-`=INDEX('All_Mappings.csv'!$H:$H,MATCH(B2,'All_Mappings.csv'!$B:$B,0))`  
+`=INDEX('All_Mappings.xlsx'!$H:$H,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
 
 This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers. 
 
