@@ -122,4 +122,4 @@ In sequence, select the next two cells and click run. The resulting JSON file ca
 
 ![Generate JSON File for Download](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/assets/generateJSON.png?raw=true)
 
-Once your JSON file is downloaded you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
+Once your JSON file is downloaded you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings in your openLCA databases. This will allow you to use the currently available [Federal LCA Commons](https://www.lcacommons.gov/) resources that have been built using the FEDEFL.
