@@ -43,13 +43,13 @@ link to all mappings CSV
 
 1. Create a UTF-8 encoded CSV file using Excel or other appropriate software. To do this in Excel, open a new workbook, select "Save As", and pick the "CSV UTF-8" file type option, using whatever file name you prefer. This encoding will help ensure that formatting and special characters are properly retained while you work with the file.
 2. Utilizing the [mapping template](Resources) hosted on this GitHub repository, copy all of the column headings into the first row of your workbook. This is the standard layout for FEDEFL mapping files.
-3. Paste in your 'source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). The list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
-4. Your flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
+3. Paste in your 'Source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). Your list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
+4. The flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
 
 
 ## Mapping Flowables
 
-1. Download the [FEDEFL and All_Mappings CSVs](Resources).
+1. Download the [FEDEFL and All_Mappings.xlsx](## Resources for Mapping).
 2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
 
 If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
