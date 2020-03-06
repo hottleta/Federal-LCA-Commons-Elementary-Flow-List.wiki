@@ -40,9 +40,9 @@ This section provides guidance to users interested in generating a mapping of th
 
 ## Preparing Source Data
 
-* Collecting new data
-* Converting existing data
-You can export the flows for an existing openLCA database using the following python script: 
+To start you will need a list of the elementary flows you wish to map. This may be newly collected data or an existing inventory you wish to convert to be FEDEFL compatible. Flows include the flowable names and their associated environmental context. The [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019) provides detailed definitions for elementary flows and the various flow components which are needed to model them appropriately.  
+    
+If you already have an openLCA database that you would like to map, you can export the flows using the following python script in openLCA: 
 
 ```
 import csv
@@ -68,7 +68,9 @@ with open(CSV_FILE, "wb") as f:
     writer.writerow([flow.refId, flow.name, cat, flow.casNumber,
                      flow.formula, refu.name, refq.name])
 ```
+You can specify the file path where you would like to save the output from openLCA.  
 
+Once you have the data for which you want to create a mapping, follow these steps:
 
 1. Create a UTF-8 encoded CSV file using Excel or other appropriate software. To do this in Excel, open a new workbook, select "Save As", and pick the "CSV UTF-8" file type option, using whatever file name you prefer. This encoding will help ensure that formatting and special characters are properly retained while you work with the file.
 2. Utilizing the [mapping template](Resources) hosted on this GitHub repository, copy all of the column headings into the first row of your workbook. This is the standard layout for FEDEFL mapping files.
