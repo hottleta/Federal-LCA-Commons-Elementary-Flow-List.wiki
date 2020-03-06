@@ -6,6 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source Data](Getting-Started-with-FEDEFL#preparing-source-data)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Flowables](Getting-Started-with-FEDEFL#mapping-flowables)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Contexts](Getting-Started-with-FEDEFL#mapping-contexts)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Generate a JSON](Getting-Started-with-FEDEFL#generating-a-json-ld-file)
 [GitHub Contributers](GitHub-Contributors)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Users](GitHub-Contributors#install-for-users)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Maintainers](GitHub-Contributors#install-for-maintainers)
