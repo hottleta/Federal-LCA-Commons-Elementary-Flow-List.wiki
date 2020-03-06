@@ -102,8 +102,24 @@ If you were able to identify a synonym or CAS you can check the FEDEFL CSV again
 
 ## Generating a JSON-LD File
 
+The FEDEFL uses a jupyter notebook ([https://jupyter.org/](https://jupyter.org/)) and binder ([https://mybinder.org/](https://mybinder.org/)) interface to enable users to interact with the python code without needing a local developer environment. Users can use this interface to generate a personalized JSON mapping file for use in openLCA from their mapping files.
 
+Launch the Run Mappings binder to initiate ‘run_mappings.ipynb’. This notebook will allow you to:  
 
-Link to Jupyter binder folder
+1. Upload a csv mapping file
+2. Automatically add universally unique identifiers (UUIDs) from the latest version of FEDEFL to your mapping file based on the 'TargetFlowName', 'TargetFlowContext', and 'TargetUnit'
+3. Generate a JSON file for downloading which can be used to produced your newly mapped dataset in openLCA [link to wiki].  
 
-Once your JSON-LD file is generated you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
+### Detailed instructions for Using the Jupyter Interface  
+
+Upon launching the binder, the mybinder interface will generate the connection to the jupyter notebook. To run the notebook, select the first cell with code and click Run.
+
+![Generate Upload Button](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/assets/generateuploadbutton.png?raw=true)
+
+This will generate an upload button. Upload your mapped CSV file that conforms to the [mapping template] (https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) prior to proceeding.
+
+In sequence, select the next two cells and click run. The resulting JSON file can be downloaded.
+
+[Generate JSON File for Download](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/assets/generateJSON.png?raw=true)
+
+Once your JSON file is downloaded you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
