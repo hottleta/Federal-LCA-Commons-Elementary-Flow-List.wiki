@@ -50,9 +50,9 @@ link to all mappings CSV
 ## Mapping Flowables
 
 1. Download the [FedElemFlowList_1.x.x.x_all.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx) and [All_Mappings.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx), which are described above in [Resources for Mapping](Getting-Started-with-FEDEFL#resources-for-mapping).
-2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
+2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers. 
 
-If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
+If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' based on your 'SourceFlowName' column.
 
 `=INDEX('TargetFlowName' array in resource files,MATCH('SourceFlowName' entry in mapping template,'SourceFlowName'array in resource files,0))`  
 
@@ -75,18 +75,19 @@ If you were able to identify a synonym or CAS you can check the FEDEFL CSV again
 
 ## Mapping Contexts
 
-1. Download the [FEDEFL and All_Mappings CSVs](Resources).
-2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
+1. Using your template and the resources you have downloaded you must now go match the appropriate FEDEFL 'TargetFlowContext' entries to the 'SourceFlowContext' records you added to your template in the pre-formatting steps.
 
-If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
+You can use the same Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowContext' based on your 'SourceFlowContext' column, but contexts can vary based on the specificity of the naming convention used in the source data.
 
-`=INDEX('TargetFlowName' array in resource files,MATCH('SourceFlowName' entry in mapping template,'SourceFlowName'array in resource files,0))`  
+Example formula in cell J2 for 'TargetFlowContext' in the template:
 
-Example formula in cell H2 for 'TargetFlowName' in the template:
+`=INDEX('All_Mappings.xlsx'!$J:$J,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
 
-`=INDEX('All_Mappings.xlsx'!$H:$H,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
+This formula can be applied to the whole list to generate your context mappings, simplifying the process, but you will want to check contexts carefully if the 'SourceFlowContext' is unspecified or limited to the primary contexts (air, ground, water). In some cases 'SourceFlowNames' may contain information relevant to the mapping of the context, for example:  
 
-This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers. 
+`Gas, natural, in ground` which would map to the 'TargetFlowContext' `resource/air/subterranean`  
+or  
+`Water, river` which would map to the 'TargetFlowContext' `resource/water/fresh water body/river`  
 
 [Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
 
