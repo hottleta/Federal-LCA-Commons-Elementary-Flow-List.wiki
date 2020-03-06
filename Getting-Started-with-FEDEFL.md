@@ -2,19 +2,19 @@ On this 'Getting Started' page you will find guidance for accessing the FEDEFL, 
 
 # Download for Use
 
-The current FEDEFL release is available on the Federal LCA Commons here:
-[FEDEFL on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/Federal_LCA_Commons/elementary_flow_list/datasets)
+The current FEDEFL release is available on the Federal LCA Commons here:  
+* [FEDEFL on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/Federal_LCA_Commons/elementary_flow_list/datasets)
 
 
 Simply click “Download” and select the format you prefer. JSON-LD is recommended for use with openLCA. Create a new database in openLCA, selecting ‘Units and flow properties’ under the ‘Database content’ category, then import your JSON_LD file to get started.
 
 
-The TRACI LCIA method is also available on the Commons mapped and ready to use with the FEDEFL. It can be found here:
-[TRACI on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/US_Environmental_Protection_Agency/TRACI/datasets)
+The TRACI LCIA method is also available on the Commons mapped and ready to use with the FEDEFL. It can be found here:  
+* [TRACI on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/US_Environmental_Protection_Agency/TRACI/datasets)
 
 
-To learn more about the Federal LCA Commons click here:
-[About the Federal LCA Commons](https://www.lcacommons.gov/about-us-0)
+To learn more about the Federal LCA Commons click here:  
+* [About the Federal LCA Commons](https://www.lcacommons.gov/about-us-0)
 
 
 # Mapping a Dataset
@@ -93,7 +93,7 @@ Example formula in cell H2 for 'TargetFlowName' in the template:
 
 This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers. 
 
-[Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
+* [Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
 
 3. In some cases you may not find a match using existing mappings. In these cases we recommend checking the following references to identify the CAS or any synonyms that may be associated with your 'SourceFlowName':
 
@@ -139,7 +139,7 @@ Upon launching the binder, the mybinder interface will generate the connection t
 
 ![Generate Upload Button](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/assets/generateuploadbutton.png?raw=true)
 
-This will generate an upload button. Upload your mapped CSV file that conforms to the [mapping template] (https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) prior to proceeding.
+This will generate an upload button. Upload your mapped CSV file that conforms to the [mapping template](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) prior to proceeding.
 
 In sequence, select the next two cells and click run. The resulting JSON file can be downloaded.
 
