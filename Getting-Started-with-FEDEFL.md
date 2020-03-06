@@ -35,14 +35,39 @@ This section provides guidance to users interested in generating a mapping of th
 
 **All current mappings**: This file provides all of the existing mappings housed within this repository and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes the 'SourceFlowName' and 'SourceFlowContext' entries for various datasets and the corresponding 'TargetFlowName' and 'TargetFlowContext' which can be helpful when mapping. This file also indicates the 'SourceUnit', 'TargetUnit', and any 'ConversionFactor' that may have been used.  
 
-* [Click here for all current mappings](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx)
+* [Click here for All Current Mappings](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx)
 
 
 ## Preparing Source Data
 
 * Collecting new data
 * Converting existing data
-* openLCA export using a python script 
+You can export the flows for an existing openLCA database using the following python script: 
+
+> import csv
+
+from org.openlca.core.model import FlowType
+from org.openlca.core.database import FlowDao
+from org.openlca.io import CategoryPath
+
+# => define the path to the CSV file here
+CSV_FILE = "C:/Users/ms/Desktop/flows.csv"
+
+with open(CSV_FILE, "wb") as f:
+  writer = csv.writer(f)
+  writer.writerow(["UUID", "Name", "Category", "CAS", "Formula", 
+                   "Ref.Unit", "Ref.Quantity"])
+  dao = FlowDao(db)
+  for flow in dao.getAll():
+    if flow.flowType != FlowType.ELEMENTARY_FLOW:
+      continue
+    cat = CategoryPath.getFull(flow.category)
+    refq = flow.referenceFlowProperty
+    refu = refq.unitGroup.referenceUnit
+    writer.writerow([flow.refId, flow.name, cat, flow.casNumber,
+                     flow.formula, refu.name, refq.name])
+
+
 
 1. Create a UTF-8 encoded CSV file using Excel or other appropriate software. To do this in Excel, open a new workbook, select "Save As", and pick the "CSV UTF-8" file type option, using whatever file name you prefer. This encoding will help ensure that formatting and special characters are properly retained while you work with the file.
 2. Utilizing the [mapping template](Resources) hosted on this GitHub repository, copy all of the column headings into the first row of your workbook. This is the standard layout for FEDEFL mapping files.
