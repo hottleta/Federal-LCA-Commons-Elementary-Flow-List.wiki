@@ -25,17 +25,17 @@ This section provides guidance to users interested in generating a mapping of th
 
 **Mapping Template**: The mapping template file simply supplies the column headers required for you to generate a mapping file, which corresponds to the [format specifications](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). As described below in the Preparing Source Data section you will want to start with a UTF-8 encoded CSV and paste these headings into the first row.  
 
-[Click here for the Mapping Template](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/mapping_template.csv)
+* [Click here for the Mapping Template](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/mapping_template.csv)
 
 
 **Complete list of FEDEFL flows**: This file provides all of the flowables and associated contexts in the FEDEFL and corresponds to the [flow list format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowList.md). This list includes CAS numbers and some synonyms for the flowables which can be helpful when mapping. This file also indicates which flowables are 'preferred' as well as which alternate units and conversion factors are available for each flowable. For more details about the flow list, please see the [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019).  
 
-[Click here for the list of FEDEFL flows](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx)
+* [Click here for the list of FEDEFL flows](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx)
 
 
 **All current mappings**: This file provides all of the existing mappings housed within this repository and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes the 'SourceFlowName' and 'SourceFlowContext' entries for various datasets and the corresponding 'TargetFlowName' and 'TargetFlowContext' which can be helpful when mapping. This file also indicates the 'SourceUnit', 'TargetUnit', and any 'ConversionFactor' that may have been used.  
 
-[Click here for all current mappings](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx)
+* [Click here for all current mappings](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx)
 
 
 ## Preparing Source Data
