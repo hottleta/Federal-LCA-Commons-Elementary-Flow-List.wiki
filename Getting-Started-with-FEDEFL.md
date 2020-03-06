@@ -1,8 +1,4 @@
-The FEDEFL is developed using a Python package. The code generates a standardized elementary flow list for use in LCA datasets as well as mappings to convert records from other sources. This list supports the Federal LCA Commons, where flows from the active version of the flow list produced by this package can be found in formats for use in LCA software. Standard formats for a Flow List and a Flow Mapping are defined and provided in the repository. Standard formats are also described for the input files used in building the flow list and implemented as CSV files in the input directory. This enables dynamic updates to the list, allowing users to add or change flows within their own projects or to submit new flows for review and inclusion in the FEDEFL releases.
-
-The version of the package (see Releases) corresponds to the version of the flow list that it provides. The complete or 'master' list contains all valid flows, where the 'preferred' flows are the recommended flows for use in LCA data. The FEDEFL script can export complete or subsets of the flow list and mapping files as a ZIP archive of JSON-LD files conforming to the openLCA software.
-
-The background and methodology behind creation of the flow list, as well as a summary of the flow list itself can be found in the USEPA Report 'The Federal LCA Commons Elementary Flow List: Background, Approach, Description and Recommendations for Use'
+On this 'Getting Started' page you will find guidance for accessing the FEDEFL, creating project mappings to convert your existing LCA project inventories to match the FEDEFL, and using our online interface to convert your new mapping files to a JSON-LD file for importing into openLCA. 
 
 # Download for Use
 
@@ -45,9 +41,10 @@ link to all mappings CSV
 * Converting existing data
 * openLCA export using a python script 
 
-1. Download the [mapping template CSV](Resources).
-2. Paste in your 'source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). The list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
-3. Your flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
+1. Create a UTF-8 encoded CSV file using Excel or other appropriate software. To do this in Excel, open a new workbook, select "Save As", and pick the "CSV UTF-8" file type option, using whatever file name you prefer. This encoding will help ensure that formatting and special characters are properly retained while you work with the file.
+2. Utilizing the [mapping template](Resources) hosted on this GitHub repository, copy all of the column headings into the first row of your workbook. This is the standard layout for FEDEFL mapping files.
+3. Paste in your 'source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). The list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
+4. Your flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
 
 
 ## Mapping Flowables
@@ -78,7 +75,28 @@ If you were able to identify a synonym or CAS you can check the FEDEFL CSV again
 
 ## Mapping Contexts
 
-info about mapping contexts
+1. Download the [FEDEFL and All_Mappings CSVs](Resources).
+2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
+
+If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
+
+`=INDEX('TargetFlowName' array in resource files,MATCH('SourceFlowName' entry in mapping template,'SourceFlowName'array in resource files,0))`  
+
+Example formula in cell H2 for 'TargetFlowName' in the template:
+
+`=INDEX('All_Mappings.xlsx'!$H:$H,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
+
+This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers. 
+
+[Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
+
+3. In some cases you may not find a match using existing mappings. In these cases we recommend checking the following references to identify the CAS or any synonyms that may be associated with your 'SourceFlowName':
+
+*  [EPA - Substance Registry Services](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
+*  [EPA - Chemistry Dashboard](https://comptox.epa.gov/dashboard)
+*  [NIH - PubChem](https://pubchem.ncbi.nlm.nih.gov/)
+
+If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'. 
 
 
 ## Generating a JSON-LD File
@@ -87,4 +105,4 @@ info about mapping contexts
 
 Link to Jupyter binder folder
 
-Once your JSON-LD file is generated you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings  in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
+Once your JSON-LD file is generated you will be able to utilize the [flow mapping feature](http://www.openlca.org/) in openLCA to link your previous flows ("SourceFlowName") to your newly created FEDEFL flow mappings in your openLCA databases. This will allow you to use the currently available Federal LCA Commons resources that have been built using the FEDEFL.
