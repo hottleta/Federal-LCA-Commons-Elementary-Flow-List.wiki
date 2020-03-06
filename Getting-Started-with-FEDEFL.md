@@ -96,7 +96,7 @@ or
 
 The FEDEFL uses a jupyter notebook ([https://jupyter.org/](https://jupyter.org/)) and binder ([https://mybinder.org/](https://mybinder.org/)) interface to enable users to interact with the python code without needing a local developer environment. Users can use this interface to generate a personalized JSON mapping file for use in openLCA from their mapping files.
 
-Launch the Run Mappings binder to initiate ‘run_mappings.ipynb’. This notebook will allow you to:  
+[Go Here](https://github.com/bl-young/Federal-LCA-Commons-Elementary-Flow-List/tree/Binder/Jupyter) to launch the Run Mappings binder to initiate ‘run_mappings.ipynb’. This notebook will allow you to:  
 
 1. Upload a csv mapping file
 2. Automatically add universally unique identifiers (UUIDs) from the latest version of FEDEFL to your mapping file based on the 'TargetFlowName', 'TargetFlowContext', and 'TargetUnit'
