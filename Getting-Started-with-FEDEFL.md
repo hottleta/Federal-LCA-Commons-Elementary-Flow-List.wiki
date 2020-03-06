@@ -108,7 +108,7 @@ Launch the Run Mappings binder to initiate ‘run_mappings.ipynb’. This notebo
 
 1. Upload a csv mapping file
 2. Automatically add universally unique identifiers (UUIDs) from the latest version of FEDEFL to your mapping file based on the 'TargetFlowName', 'TargetFlowContext', and 'TargetUnit'
-3. Generate a JSON file for downloading which can be used to produced your newly mapped dataset in openLCA [link to wiki].  
+3. Generate a JSON file for downloading which can be used to integrate your newly mapped dataset with an openLCA database.  
 
 ### Detailed instructions for Using the Jupyter Interface  
 
