@@ -44,7 +44,8 @@ This section provides guidance to users interested in generating a mapping of th
 * Converting existing data
 You can export the flows for an existing openLCA database using the following python script: 
 
-`import csv
+```
+import csv
 
 from org.openlca.core.model import FlowType
 from org.openlca.core.database import FlowDao
@@ -65,8 +66,8 @@ with open(CSV_FILE, "wb") as f:
     refq = flow.referenceFlowProperty
     refu = refq.unitGroup.referenceUnit
     writer.writerow([flow.refId, flow.name, cat, flow.casNumber,
-                     flow.formula, refu.name, refq.name])`
-
+                     flow.formula, refu.name, refq.name])
+```
 
 
 1. Create a UTF-8 encoded CSV file using Excel or other appropriate software. To do this in Excel, open a new workbook, select "Save As", and pick the "CSV UTF-8" file type option, using whatever file name you prefer. This encoding will help ensure that formatting and special characters are properly retained while you work with the file.
