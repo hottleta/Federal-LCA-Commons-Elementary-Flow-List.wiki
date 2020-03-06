@@ -49,7 +49,7 @@ link to all mappings CSV
 
 ## Mapping Flowables
 
-1. Download the [FEDEFL and All_Mappings.xlsx](Getting-Started-with-FEDEFL#resources-for-mapping).
+1. Download the [FedElemFlowList_1.x.x.x_all.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx) and [All_Mappings.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx), which are described above in [Resources for Mapping](Getting-Started-with-FEDEFL#resources-for-mapping).
 2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
 
 If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' to your 'SourceFlowName' column.
