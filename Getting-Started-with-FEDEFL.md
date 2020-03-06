@@ -89,15 +89,7 @@ This formula can be applied to the whole list to generate your context mappings,
 or  
 `Water, river` which would map to the 'TargetFlowContext' `resource/water/fresh water body/river`  
 
-[Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
-
-3. In some cases you may not find a match using existing mappings. In these cases we recommend checking the following references to identify the CAS or any synonyms that may be associated with your 'SourceFlowName':
-
-*  [EPA - Substance Registry Services](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
-*  [EPA - Chemistry Dashboard](https://comptox.epa.gov/dashboard)
-*  [NIH - PubChem](https://pubchem.ncbi.nlm.nih.gov/)
-
-If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'. 
+3. In some cases you may not find a match using existing mappings. In these cases we recommend you check all the currently available contexts for your 'TargetFlowName' in the [FedElemFlowList_1.x.x.x_all.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx).
 
 
 ## Generating a JSON-LD File
