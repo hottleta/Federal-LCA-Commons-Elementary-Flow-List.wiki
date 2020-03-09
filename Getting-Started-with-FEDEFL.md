@@ -38,6 +38,11 @@ This section provides guidance to users interested in generating a mapping of th
 * [Click here for All Current Mappings](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/All_Mappings.xlsx)
 
 
+**All contexts**: This file provides all of the available environmental contexts for FEDEFL and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes only the 'TargetFlowContext' names. This file is helpful when determining which contexts to assign for your flows.  
+
+* [Click here for All Contexts](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FEDEFLcontexts.xlsx)
+
+
 ## Preparing Source Data
 
 To start you will need a list of the elementary flows you wish to map. This may be newly collected data or an existing inventory you wish to convert to be FEDEFL compatible. Flows include the flowable names and their associated environmental context. The [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019) provides detailed definitions for elementary flows and the various flow components which are needed to model them appropriately.  
@@ -108,19 +113,15 @@ If you were able to identify a synonym or CAS you can check the FEDEFL CSV again
 
 1. Using your template and the resources you have downloaded you must now go match the appropriate FEDEFL 'TargetFlowContext' entries to the 'SourceFlowContext' records you added to your template in the pre-formatting steps.
 
-You can use the same Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowContext' based on your 'SourceFlowContext' column, but contexts can vary based on the specificity of the naming convention used in the source data.
+You will want to make a list of each unique 'SourceFlowContext' entry and create matches to the appropriate FEDEFL 'TargetFlowContext', referencing the [All Contexts resource file](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FEDEFLcontexts.xlsx).
 
-Example formula in cell J2 for 'TargetFlowContext' in the template:
+Once you have your list you can add the mappings to the 'TargetFlowContext' column of your mapping file.
 
-`=INDEX('All_Mappings.xlsx'!$J:$J,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
-
-This formula can be applied to the whole list to generate your context mappings, simplifying the process, but you will want to check contexts carefully if the 'SourceFlowContext' is unspecified or limited to the primary contexts (air, ground, water). In some cases 'SourceFlowNames' may contain information relevant to the mapping of the context, for example:  
+You will want to check contexts carefully if the 'SourceFlowContext' is unspecified or limited to the primary contexts (air, ground, water). In some cases 'SourceFlowNames' may contain information relevant to the mapping of the context, for example:  
 
 `Gas, natural, in ground` which would map to the 'TargetFlowContext' `resource/air/subterranean`  
 or  
 `Water, river` which would map to the 'TargetFlowContext' `resource/water/fresh water body/river`  
-
-3. In some cases you may not find a match using existing mappings. In these cases we recommend you check all the currently available contexts for your 'TargetFlowName' in the [FedElemFlowList_1.x.x.x_all.xlsx](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx).
 
 
 ## Generating a JSON-LD File
