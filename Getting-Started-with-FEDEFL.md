@@ -108,6 +108,8 @@ This formula can be applied to the whole list to generate as many mappings as po
 
 If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'. 
 
+The 'MatchCondition' field does not impact the automated JSON generation, but can be helpful to record relationships between the 'SourceFlowName' and 'TargetFlowName'. The [Flow Mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) guidance provides standard signs used for this field.
+
 
 ## Mapping Contexts
 
@@ -122,6 +124,33 @@ You will want to check contexts carefully if the 'SourceFlowContext' is unspecif
 `Gas, natural, in ground` which would map to the 'TargetFlowContext' `resource/air/subterranean`  
 or  
 `Water, river` which would map to the 'TargetFlowContext' `resource/water/fresh water body/river`  
+
+
+## Mapping Target Units
+
+You can use a similar Index/Match formula to generate the appropriate mappings for your 'TargetUnit' column based on your 'SourceFlowName' column.
+
+`=INDEX('TargetUnit' array in resource files,MATCH('TargetFlowName' entry in mapping template,'TargetFlowName'array in resource files,0))`  
+
+Example formula in cell K2 for 'TargetUnit' in the template:
+
+`=INDEX('All_Mappings.xlsx'!$K:$K,MATCH(B2,'All_Mappings.xlsx'!$H:$H,0))`  
+
+This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. You can also reference the [full list of FEDEFL flows](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/blob/wiki/wiki/resources/FedElemFlowList_1.0.1.1_all.xlsx) to verify the 'TargetUnit' or to identify any alternate units. If your 'SourceUnit' does not match the 'TargetUnit' but is listed as an alternate unit in the FEDEFL, a conversion value will automatically be applied to your mapping during the generation of the JSON file.
+
+If left blank, the 'ConversionFactor' field is assumed to be 1, meaning that the source flow and target flow are in the same units and quantity.
+
+## Remaining Fields in the Mapping File
+
+The remaining fields are not required for your mapping file:
+
+* 'SourceList': Can be used to record a name for your source data
+* 'SourceFlowUUID': Can be used to record the UUID from your source data if applicable
+* 'Mapper': Can be used to record the name of the person who mapped the flow
+* 'Verifyer': Can be used to record the name of the person verifying the flow mapping
+* 'LastUpdated': Can be used to record the date that the mapping was generated
+
+'TargetFlowUUID' **should not be filled out**, this will be generated during the creation of your JSON file.
 
 
 ## Generating a JSON-LD File
